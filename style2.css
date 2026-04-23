@@ -1,0 +1,104 @@
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background-color: #f5f7fa;
+    }
+
+    header {
+        background: linear-gradient(135deg, #ff914d, #ff6f61);
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        background-color: #222;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav a {
+        color: white;
+        padding: 15px 25px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        background-color: #ff914d;
+    }
+
+    .hero {
+        height: 250px;
+        background: url('https://images.unsplash.com/photo-1558788353-f76d92427f16') center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .hero h1 {
+        background: rgba(0,0,0,0.5);
+        padding: 15px 25px;
+        border-radius: 10px;
+        font-size: 2.5em;
+    }
+
+    .section {
+        padding: 50px 20px;
+        max-width: 1000px;
+        margin: auto;
+        text-align: center;
+    }
+
+    .section h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .section p {
+        font-size: 16px;
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .team {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .member {
+        background: white;
+        width: 220px;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .member img {
+        width: 100%;
+        border-radius: 50%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        padding: 30px;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+</style>

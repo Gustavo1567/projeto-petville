@@ -1,0 +1,220 @@
+/* =========================================
+   CONSULTAS VETERINÁRIAS
+========================================= */
+
+.consulta {
+    width: 100%;
+    padding: 70px 20px;
+
+    background-color: #fff7f0;
+}
+
+.consulta-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+
+    gap: 50px;
+}
+
+
+/* =========================================
+   TEXTO
+========================================= */
+
+.consulta-texto {
+    flex: 1;
+}
+
+.consulta-texto h2 {
+    color: #ff7b54;
+
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.consulta-texto h3 {
+    color: #333;
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+}
+
+.consulta-texto > p {
+    color: #555;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   SERVIÇOS DA CONSULTA
+========================================= */
+
+.consulta-servicos {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.consulta-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.consulta-item:hover {
+    transform: translateX(5px);
+}
+
+.consulta-item span {
+    font-size: 30px;
+}
+
+.consulta-item h4 {
+    color: #333;
+
+    margin-bottom: 4px;
+
+    font-size: 17px;
+}
+
+.consulta-item p {
+    color: #666;
+
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   BOTÃO
+========================================= */
+
+.btn-consulta {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background-color: #ff7b54;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.btn-consulta:hover {
+    background-color: #e85f3a;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   IMAGEM
+========================================= */
+
+.consulta-imagem {
+    flex: 1;
+}
+
+.consulta-imagem img {
+    display: block;
+
+    width: 100%;
+
+    height: 420px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .consulta-conteudo {
+        flex-direction: column;
+    }
+
+    .consulta-texto {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .consulta-imagem {
+        width: 100%;
+    }
+
+    .consulta-imagem img {
+        height: 350px;
+    }
+
+    .consulta-item {
+        text-align: left;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .consulta {
+        padding: 50px 20px;
+    }
+
+    .consulta-texto h2 {
+        font-size: 30px;
+    }
+
+    .consulta-texto h3 {
+        font-size: 21px;
+    }
+
+    .consulta-imagem img {
+        height: 280px;
+    }
+
+    .btn-consulta {
+        width: 100%;
+
+        text-align: center;
+    }
+}

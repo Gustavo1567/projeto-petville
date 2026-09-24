@@ -1,0 +1,225 @@
+/* =========================================
+   BANHO E TOSA - VERTICAL
+========================================= */
+
+.banho-tosa {
+    width: 100%;
+    padding: 60px 20px;
+    background-color: #fff7f0;
+}
+
+.banho-tosa-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 30px;
+}
+
+/* =========================================
+   TEXTO
+========================================= */
+
+.banho-tosa-texto {
+    width: 100%;
+    text-align: center;
+}
+
+.banho-tosa-texto h2 {
+    margin-bottom: 10px;
+
+    color: #ff7b54;
+    font-size: 40px;
+}
+
+.banho-tosa-texto h3 {
+    margin-bottom: 20px;
+
+    color: #333;
+    font-size: 25px;
+}
+
+.banho-tosa-texto > p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   SERVIÇOS
+========================================= */
+
+.servicos-banho {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.servico {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    text-align: left;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.servico:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ÍCONES */
+
+.servico span {
+    font-size: 32px;
+
+    min-width: 45px;
+
+    text-align: center;
+}
+
+/* TÍTULOS */
+
+.servico h4 {
+    margin: 0 0 5px;
+
+    color: #333;
+
+    font-size: 18px;
+}
+
+/* DESCRIÇÃO */
+
+.servico p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+/* =========================================
+   BOTÃO
+========================================= */
+
+.banho-tosa .btn {
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background-color: #ff7b54;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.banho-tosa .btn:hover {
+    background-color: #e85f3a;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   IMAGEM
+========================================= */
+
+.banho-tosa-imagem {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.banho-tosa-imagem img {
+    width: 100%;
+    max-width: 700px;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .banho-tosa {
+        padding: 45px 15px;
+    }
+
+    .banho-tosa-texto h2 {
+        font-size: 30px;
+    }
+
+    .banho-tosa-texto h3 {
+        font-size: 21px;
+    }
+
+    .banho-tosa-texto > p {
+        font-size: 15px;
+    }
+
+    .servico {
+        padding: 15px;
+    }
+
+    .servico span {
+        font-size: 27px;
+    }
+
+    .servico h4 {
+        font-size: 16px;
+    }
+
+    .servico p {
+        font-size: 14px;
+    }
+
+    .banho-tosa-imagem img {
+        height: 280px;
+    }
+
+    .banho-tosa .btn {
+        width: 100%;
+    }
+}
